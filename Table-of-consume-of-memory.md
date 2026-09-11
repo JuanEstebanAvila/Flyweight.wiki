@@ -1,4 +1,4 @@
-| Métrica | Con Flyweight | Sin Flyweight |
+| Metric | With Flyweight | Without Flyweight |
 | :--- | :--- | :--- |
-| Objetos de gran tamaño creados | 2 | 100,000 |
-| Memoria consumida (MB) | 2 | 960 |
+| Large-sized objects created | 2 | 100,000 |
+| Consumed Memory (MB) | 2 | 960 |
